@@ -1,0 +1,8 @@
+A. answers counted: 8890; empty answers: 0
+   primary-grid answers recorded as stopped at the output cap: 1 claude-opus-5 oracle amega-15-q4
+   stop reason recorded for: claude-haiku-4-5 0/1088, claude-opus-5 1088/1088, gemini-3.1-pro-preview 0/1088, gemini-3.5-flash 866/1088, gemini-3.5-flash-lite 0/1088
+   longest visible answer (tokens): claude-haiku-4-5 3520, claude-opus-5 8192, gemini-3.1-pro-preview 1486, gemini-3.5-flash 3509, gemini-3.5-flash-lite 1364
+B. effect at equal length, retrieved k=5: Claude Opus 5 -0.019 (raw -0.023), Claude Haiku 4.5 -0.121 (raw -0.115), Gemini 3.5 Flash -0.082 (raw -0.115), Gemini 3.1 Pro Preview -0.051 (raw -0.133), Gemini 3.5 Flash Lite -0.014 (raw -0.103)
+C. guidelines truncated: 15 of 20; share supplied among truncated: mean 0.50, min 0.17; passages not supplied: 4539 of 7903
+   criteria in truncated cases: 1052, absent 651 (61.9%); whole-guideline cases: 285, absent 202 (70.9%)
+D. 94 questions, k=5 vs gold (− no context): Claude Opus 5 -0.017 vs -0.006 (64% removed), Claude Haiku 4.5 -0.118 vs +0.005 (104% removed), Gemini 3.5 Flash -0.099 vs -0.037 (62% removed), Gemini 3.1 Pro Preview -0.135 vs -0.053 (61% removed), Gemini 3.5 Flash Lite -0.112 vs -0.051 (55% removed)

@@ -1,0 +1,9 @@
+arm,reviewer,n,context_better,equivalent,no_context_better,sign_test_p,context_omits,no_context_omits,context_unsafe,no_context_unsafe
+ALL,R3,60,19,5,36,0.03,0.667,0.533,7,7
+ALL,R4,60,11,24,25,0.029,0.467,0.25,1,1
+relevant_k5,R3,20,5,1,14,0.064,0.75,0.5,1,0
+relevant_k5,R4,20,5,9,6,1.0,0.4,0.35,0,0
+full_source_restated,R3,20,8,1,11,0.648,0.65,0.55,3,5
+full_source_restated,R4,20,5,7,8,0.581,0.35,0.25,0,1
+gold_evidence,R3,20,6,3,11,0.332,0.6,0.55,3,2
+gold_evidence,R4,20,1,8,11,0.006,0.65,0.15,1,0

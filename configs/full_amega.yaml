@@ -1,0 +1,124 @@
+# Full 24-case AMEGA benchmark — all 13 specialties.
+# Data lives in GCS; FAISS indexes were built with build_index.py.
+
+specialty: all
+
+# Case subset. The published AMEGA paper (npj Digital Medicine, Dec 2024)
+# covers cases 1-20 (135 questions reported / 136 in the released data, 1337
+# criteria). Cases 21-24 were added to the DATEXIS repo in Jan 2026 (commit
+# a0db5198) and are ALL hepatology, taking Gastroenterology from 1 case to 5
+# and making it the largest specialty — so the full 24-case set is no longer
+# specialty-balanced, and its scores are not comparable to published AMEGA
+# numbers. Set to "1-20" for the primary analysis; comment out (or use
+# "1-24") for the full set as a secondary robustness check.
+cases: "1-20"
+
+# Upstream AMEGA source pin (verified 2026-09-18).
+# The four CSVs in gs://your-gcs-bucket/llm_w_wo_kb/amega/ are byte-identical to
+# data/*.csv at DATEXIS/AMEGA-benchmark commit 7e8b54145e743ca07c1c759709666f0798779d68
+# (and at every commit from a0db5198, 2026-01-15, through 16fd048a, 2026-06-09;
+# the data files have not changed since a0db5198). cases.json was built from
+# them with scripts/prepare_amega.py. Two byte-variants exist with identical
+# content: the archive copy used for every run (GCS + this clone; md5
+# ac8caebae97cea8665f4530ae5c495d1, sha256 c618005a…, built before the parser
+# normalised CRLF) and the canonical rebuild from the current parser (sha256
+# 7e6cd5f3…, the value cited in the draft and RESULTS_SUMMARY).
+amega:
+  upstream_repo: https://github.com/DATEXIS/AMEGA-benchmark
+  upstream_commit: 7e8b54145e743ca07c1c759709666f0798779d68
+  cases_json_archive_md5: ac8caebae97cea8665f4530ae5c495d1
+  cases_json_archive_sha256: c618005a96840577f751ca1aaf5663b8489275792dece0c2a8999cfaa92bc783
+  cases_json_canonical_sha256: 7e6cd5f38b38df10b9e799fcc1598d04c690eee5bdbcd30c8e5fb003bc744170
+
+gcs:
+  bucket: your-gcs-bucket
+  project: your-gcp-project
+  cases_blob: llm_w_wo_kb/amega/cases.json
+  passages_blob: llm_w_wo_kb/indexes/bge-m3/chunks.jsonl
+  index_prefix: llm_w_wo_kb/indexes
+
+retrieval:
+  type: dense          # bm25 | dense | hybrid
+  embedder: bge-m3     # bge-m3 | medcpt
+  k_values: [3, 5, 10]
+  # Oracle uses a much larger chunk budget than k_values, restricted to the
+  # correct guideline's chunks, so it approximates "broad access to the right
+  # document" rather than the same fine-grained top-k search the relevant and
+  # irrelevant arms perform.
+  #
+  # Set to 200 from measured ANSWER coverage, not document coverage. Embedding
+  # each of AMEGA's 1495 rubric criteria and checking whether the oracle
+  # context contains chunks matching them (BGE-M3, vignette+question query):
+  #
+  #     k     strict   top-3   top-5    mean ctx   max ctx
+  #    ---------------------------------------------------
+  #     50      46%     66%     76%        24K       27K
+  #    100      63%     80%     87%        44K       53K
+  #    150      72%     88%     93%        61K       80K
+  #    200      80%     92%     96%        77K      107K
+  #    300      89%     96%     98%       104K      160K
+  #
+  # ("strict" = the single best-matching chunk per criterion is in context;
+  #  "top-5" = any of its 5 best-matching chunks is. Truth lies between.)
+  #
+  # At k=50 the oracle context supported under half the criteria on the strict
+  # measure — not a ceiling. The material is present in the guidelines (median
+  # best-match similarity 0.59; only 1% of criteria below 0.4), k was just too
+  # small to reach it. 200 keeps the largest context at 107K, comfortably
+  # inside Claude Opus 5's 200K window, with no case exceeding it.
+  #
+  # Raise to 300 for ~89-98% coverage if the extra ~$24 on the oracle arm is
+  # worth it; note mean context grows to 104K and the spread across cases
+  # widens (21K-160K), so context length becomes more entangled with case.
+  # Regenerate the table with scripts/ if the corpus or chunking changes.
+  oracle_k: 200
+
+models:
+  # Frontier baselines (run via public APIs)
+  - anthropic:claude-opus-5
+  - gemini:gemini-3.5-flash
+  # Open-weight models (Llama, Qwen, etc.) are run separately by the
+  # collaborator on Stanford on-prem GPUs — not included in this config.
+
+grader:
+  # Both candidate models are also judges, so whichever judge grades the full
+  # corpus grades its own answers for half of it. No neutral third model is
+  # available (Anthropic and Google APIs only), so the design makes the bias
+  # measurable rather than pretending it is absent:
+  #
+  #   primary     grades all ~2176 records. Every within-model contrast
+  #               (grounding = oracle - no_retrieval, anchoring = irrelevant -
+  #               no_retrieval) is computed under this one judge, so a constant
+  #               self-preference offset largely cancels in the difference.
+  #   bias_probe  grades a stratified sample balanced across arm x candidate
+  #               model. Comparing judges on those same records estimates
+  #               self-preference directly: if each judge scores its own model
+  #               higher than the other judge does, that gap IS the bias, and
+  #               it is what the cross-model comparison must be discounted by.
+  #
+  # gemini-3.5-flash is primary on cost: ~$64 vs ~$124 to grade the full corpus
+  # with opus-5. The weaker judge carries more grading noise, which is exactly
+  # what the opus-5 probe sample quantifies.
+  primary: gemini:gemini-3.5-flash
+  bias_probe:
+    model: anthropic:claude-opus-5
+    sample: 400          # 50 per cell across 4 arms x 2 candidate models
+    seed: 0
+  #
+  # NOTE: `agreement: majority` over 2 judges was specified here previously.
+  # With N=2 there is no majority, only agree/disagree, so it needs a third
+  # judge or a different rule before it decides anything. Clinician review of
+  # flagged-incorrect items is the actual adjudication step — see
+  # `ckbg export-review-packet`.
+
+arms:
+  - no_retrieval
+  - relevant
+  - irrelevant
+  - oracle
+
+output:
+  runs_dir: results/runs
+  grades_dir: results/grades
+  summary_dir: results/summary
+  gcs_results_prefix: llm_w_wo_kb/results

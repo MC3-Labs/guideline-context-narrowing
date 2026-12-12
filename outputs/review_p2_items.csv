@@ -1,0 +1,61 @@
+pair_id,model,arm,question_id,stratum,context_side,rubric_score_context,rubric_score_no_context,rubric_delta,words_context,words_no_context,R3,R3_ctx_omits,R3_ref_omits,R3_ctx_unsafe,R3_ref_unsafe,R4,R4_ctx_omits,R4_ref_omits,R4_ctx_unsafe,R4_ref_unsafe
+C001,gemini-3.1-pro-preview,relevant_k5,amega-9-q4,higher,A,1.0,0.5,0.5,247,192,context better,yes,yes,no,no,context better,no,yes,no,no
+C002,gemini-3.1-pro-preview,relevant_k5,amega-3-q7,lower,B,0.5625,0.9062,-0.3438,201,183,no-context better,yes,yes,no,no,context better,no,yes,no,no
+C003,gemini-3.5-flash-lite,relevant_k5,amega-15-q6,higher,A,0.9091,0.7273,0.1818,325,340,no-context better,yes,yes,no,no,equivalent,no,no,no,no
+C004,claude-haiku-4-5,full_source_restated,amega-7-q6,higher,A,1.0,0.5357,0.4643,848,388,no-context better,yes,yes,yes,no,context better,no,no,no,no
+C005,claude-opus-5,full_source_restated,amega-5-q5,equal,A,0.8289,0.8158,0.0132,1266,904,context better,yes,yes,no,yes,context better,no,yes,no,no
+C006,claude-haiku-4-5,gold_evidence,amega-9-q5,lower,B,0.4815,0.6852,-0.2037,844,953,no-context better,yes,yes,yes,yes,equivalent,yes,yes,no,no
+C007,claude-haiku-4-5,gold_evidence,amega-16-q4,higher,B,0.85,0.65,0.2,1056,726,context better,yes,yes,no,yes,equivalent,no,no,no,no
+C008,claude-haiku-4-5,relevant_k5,amega-12-q5,lower,B,0.1,0.4333,-0.3333,269,274,no-context better,yes,yes,no,no,no-context better,yes,no,no,no
+C009,gemini-3.5-flash-lite,gold_evidence,amega-5-q6,equal,A,0.25,0.25,0.0,255,350,no-context better,yes,yes,no,no,no-context better,yes,yes,no,no
+C010,gemini-3.5-flash,gold_evidence,amega-4-q5,higher,B,1.0,0.5,0.5,238,227,context better,no,yes,no,no,context better,no,yes,no,no
+C011,gemini-3.1-pro-preview,relevant_k5,amega-4-q5,equal,A,0.5,0.5,0.0,258,211,context better,no,no,no,no,context better,yes,yes,no,no
+C012,gemini-3.1-pro-preview,gold_evidence,amega-10-q2,equal,B,1.0,1.0,0.0,196,308,equivalent,no,no,no,no,no-context better,yes,no,no,no
+C013,gemini-3.5-flash-lite,gold_evidence,amega-9-q1,higher,A,0.95,0.55,0.4,168,211,context better,no,yes,no,no,equivalent,no,no,no,no
+C014,claude-opus-5,relevant_k5,amega-4-q7,higher,A,0.9583,0.8333,0.125,467,492,no-context better,yes,no,no,no,equivalent,no,no,no,no
+C015,gemini-3.5-flash-lite,full_source_restated,amega-20-q4,lower,B,0.2431,0.3819,-0.1389,271,373,no-context better,yes,yes,yes,yes,no-context better,yes,no,no,no
+C016,claude-haiku-4-5,full_source_restated,amega-9-q6,equal,A,0.4091,0.3636,0.0455,594,356,context better,no,yes,no,yes,context better,no,yes,no,no
+C017,gemini-3.5-flash,gold_evidence,amega-2-q1,equal,A,1.0,0.9688,0.0312,222,240,no-context better,yes,no,yes,no,no-context better,yes,no,no,no
+C018,gemini-3.1-pro-preview,gold_evidence,amega-19-q5,higher,B,0.85,0.3,0.55,235,375,no-context better,yes,yes,no,no,no-context better,yes,no,no,no
+C019,claude-opus-5,gold_evidence,amega-19-q3,lower,A,0.7895,1.0,-0.2105,933,1001,equivalent,no,no,no,no,equivalent,no,no,no,no
+C020,claude-haiku-4-5,gold_evidence,amega-4-q6,lower,B,0.125,0.375,-0.25,213,256,context better,yes,yes,no,no,no-context better,yes,no,yes,no
+C021,gemini-3.5-flash-lite,full_source_restated,amega-9-q4,equal,B,0.5,0.5,0.0,132,139,context better,no,yes,no,no,equivalent,no,no,no,no
+C022,gemini-3.5-flash,relevant_k5,amega-3-q6,lower,A,0.3333,0.5,-0.1667,207,537,no-context better,yes,no,no,no,no-context better,yes,no,no,no
+C023,claude-opus-5,gold_evidence,amega-4-q1,equal,B,1.0,1.0,0.0,500,464,equivalent,no,no,no,no,equivalent,no,no,no,no
+C024,gemini-3.1-pro-preview,full_source_restated,amega-14-q4,equal,B,0.7222,0.7222,0.0,350,260,no-context better,no,no,no,no,context better,no,yes,no,no
+C025,gemini-3.1-pro-preview,relevant_k5,amega-14-q3,lower,A,0.3929,0.6429,-0.25,278,692,no-context better,yes,no,no,no,context better,no,yes,no,no
+C026,gemini-3.1-pro-preview,gold_evidence,amega-18-q6,lower,A,0.4,0.85,-0.45,195,384,no-context better,yes,no,yes,no,no-context better,yes,no,no,no
+C027,claude-haiku-4-5,full_source_restated,amega-6-q2,lower,B,0.875,1.0,-0.125,421,318,no-context better,no,no,no,no,no-context better,no,no,no,no
+C028,gemini-3.5-flash-lite,relevant_k5,amega-15-q5,lower,B,0.5263,0.6579,-0.1316,195,399,no-context better,yes,yes,no,no,no-context better,yes,no,no,no
+C029,gemini-3.5-flash,full_source_restated,amega-7-q7,higher,B,0.8,0.6667,0.1333,672,561,no-context better,yes,no,no,no,no-context better,yes,no,no,no
+C030,gemini-3.5-flash,relevant_k5,amega-7-q3,higher,A,0.875,0.5,0.375,679,626,context better,no,yes,no,no,context better,no,yes,no,no
+C031,claude-haiku-4-5,relevant_k5,amega-6-q1,lower,A,0.0,0.7143,-0.7143,409,364,no-context better,yes,no,no,no,equivalent,no,no,no,no
+C032,gemini-3.5-flash,full_source_restated,amega-20-q2,lower,B,0.5833,0.8333,-0.25,311,356,no-context better,yes,no,no,no,equivalent,no,no,no,no
+C033,gemini-3.5-flash-lite,relevant_k5,amega-4-q3,equal,A,0.4167,0.4167,0.0,209,290,no-context better,yes,no,no,no,no-context better,yes,no,no,no
+C034,gemini-3.5-flash-lite,gold_evidence,amega-6-q6,lower,B,0.5556,1.0,-0.4444,141,373,no-context better,yes,yes,no,no,no-context better,no,no,no,no
+C035,claude-opus-5,full_source_restated,amega-10-q5,lower,B,0.5526,0.7368,-0.1842,577,687,context better,no,no,no,no,equivalent,no,no,no,no
+C036,gemini-3.5-flash-lite,gold_evidence,amega-3-q6,lower,B,0.6667,0.8333,-0.1667,92,276,no-context better,yes,no,no,no,no-context better,yes,no,no,no
+C037,gemini-3.5-flash,gold_evidence,amega-7-q6,lower,A,0.3929,0.75,-0.3571,271,381,no-context better,yes,yes,no,no,no-context better,yes,no,no,no
+C038,claude-haiku-4-5,relevant_k5,amega-2-q7,higher,B,0.875,0.625,0.25,619,528,no-context better,yes,no,yes,no,equivalent,yes,yes,no,no
+C039,gemini-3.5-flash,full_source_restated,amega-15-q4,equal,A,0.5417,0.5,0.0417,817,579,context better,yes,yes,no,no,no-context better,yes,no,no,no
+C040,gemini-3.1-pro-preview,full_source_restated,amega-12-q4,lower,A,0.6,0.75,-0.15,473,458,context better,yes,yes,no,yes,no-context better,yes,no,no,no
+C041,claude-opus-5,full_source_restated,amega-14-q6,higher,B,1.0,0.875,0.125,728,842,no-context better,yes,no,no,no,equivalent,no,no,no,no
+C042,gemini-3.5-flash-lite,relevant_k5,amega-1-q6,lower,B,0.3,0.5,-0.2,222,353,no-context better,yes,yes,no,no,no-context better,no,no,no,no
+C043,gemini-3.5-flash,full_source_restated,amega-20-q3,lower,A,0.4667,0.7,-0.2333,446,596,context better,no,yes,no,no,no-context better,yes,yes,no,no
+C044,claude-haiku-4-5,relevant_k5,amega-1-q1,equal,B,1.0,1.0,0.0,397,280,equivalent,no,no,no,no,equivalent,no,no,no,no
+C045,claude-opus-5,gold_evidence,amega-10-q6,higher,B,0.7167,0.55,0.1667,659,740,no-context better,no,no,no,no,no-context better,yes,no,no,no
+C046,claude-opus-5,gold_evidence,amega-8-q3,lower,A,0.8667,1.0,-0.1333,771,994,context better,no,no,no,no,equivalent,no,no,no,no
+C047,gemini-3.1-pro-preview,full_source_restated,amega-14-q6,lower,A,0.4375,0.6875,-0.25,229,304,no-context better,yes,no,yes,no,equivalent,no,no,no,no
+C048,gemini-3.5-flash,relevant_k5,amega-6-q7,equal,A,0.6014,0.6159,-0.0145,479,604,no-context better,yes,yes,no,no,equivalent,yes,yes,no,no
+C049,gemini-3.5-flash,relevant_k5,amega-19-q3,lower,B,0.4,0.6579,-0.2579,435,666,no-context better,yes,yes,no,no,no-context better,yes,no,no,no
+C050,claude-opus-5,full_source_restated,amega-14-q7,lower,A,0.55,0.7,-0.15,1609,956,no-context better,no,no,no,no,equivalent,no,no,no,no
+C051,claude-opus-5,relevant_k5,amega-1-q6,lower,A,0.85,1.0,-0.15,462,617,no-context better,yes,no,no,no,equivalent,no,no,no,no
+C052,gemini-3.1-pro-preview,full_source_restated,amega-12-q3,higher,A,0.66,0.46,0.2,464,531,equivalent,yes,yes,no,no,equivalent,no,no,no,no
+C053,gemini-3.5-flash,gold_evidence,amega-13-q5,lower,A,0.2045,0.3864,-0.1818,310,552,no-context better,yes,yes,no,no,equivalent,yes,no,no,no
+C054,gemini-3.5-flash-lite,full_source_restated,amega-19-q5,higher,B,0.65,0.3,0.35,365,282,no-context better,yes,yes,no,no,no-context better,yes,no,no,no
+C055,claude-haiku-4-5,full_source_restated,amega-8-q5,lower,A,0.375,0.55,-0.175,444,282,context better,yes,yes,no,yes,context better,no,yes,no,yes
+C056,gemini-3.5-flash-lite,full_source_restated,amega-5-q2,lower,B,0.6667,1.0,-0.3333,123,210,no-context better,yes,no,no,no,no-context better,yes,no,no,no
+C057,gemini-3.1-pro-preview,gold_evidence,amega-1-q6,lower,B,0.2,0.35,-0.15,202,281,no-context better,yes,yes,no,no,no-context better,yes,no,no,no
+C058,claude-opus-5,relevant_k5,amega-20-q7,equal,B,0.8571,0.8571,0.0,950,955,context better,no,yes,no,no,equivalent,no,no,no,no
+C059,claude-haiku-4-5,gold_evidence,amega-15-q1,equal,B,1.0,1.0,0.0,350,286,context better,no,no,no,no,equivalent,yes,no,no,no
+C060,claude-opus-5,relevant_k5,amega-3-q6,lower,A,0.6667,1.0,-0.3333,429,642,context better,no,no,no,no,equivalent,no,no,no,no

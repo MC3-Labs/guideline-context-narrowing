@@ -1,0 +1,141 @@
+model,condition,arm,k,stratum,n_criteria,n_cases,no_ctx_attainment,effect,ci_lo,ci_hi,p_boot,ci_excludes_zero
+claude-opus-5,rel k=3,relevant,3,ALL,1337,20,0.8904,-0.0153,-0.0312,-0.0004,0.048,1
+claude-opus-5,rel k=3,relevant,3,SUPPORTED,463,19,0.9611,0.0011,-0.0152,0.0192,0.962,0
+claude-opus-5,rel k=3,relevant,3,ABSENT,853,20,0.8494,-0.0246,-0.0451,-0.0039,0.017,1
+claude-opus-5,rel k=3,relevant,3,CONTRADICTED,21,10,1.0,0.0,0.0,0.0,1.0,0
+claude-opus-5,rel k=5,relevant,5,ALL,1337,20,0.8904,-0.0322,-0.0477,-0.0187,0.0,1
+claude-opus-5,rel k=5,relevant,5,SUPPORTED,463,19,0.9611,-0.0173,-0.0386,0.0,0.058,0
+claude-opus-5,rel k=5,relevant,5,ABSENT,853,20,0.8494,-0.0404,-0.0568,-0.0248,0.0,1
+claude-opus-5,rel k=5,relevant,5,CONTRADICTED,21,10,1.0,-0.0238,-0.0833,0.0,0.709,0
+claude-opus-5,rel k=10,relevant,10,ALL,1337,20,0.8904,-0.0232,-0.0423,-0.0062,0.007,1
+claude-opus-5,rel k=10,relevant,10,SUPPORTED,463,19,0.9611,-0.0086,-0.024,0.0076,0.309,0
+claude-opus-5,rel k=10,relevant,10,ABSENT,853,20,0.8494,-0.0293,-0.0582,-0.0044,0.024,1
+claude-opus-5,rel k=10,relevant,10,CONTRADICTED,21,10,1.0,-0.0952,-0.2105,0.0,0.215,0
+claude-opus-5,irrel k=3,irrelevant,3,ALL,1337,20,0.8904,-0.0243,-0.0383,-0.0113,0.001,1
+claude-opus-5,irrel k=3,irrelevant,3,SUPPORTED,463,19,0.9611,-0.0086,-0.0329,0.0177,0.543,0
+claude-opus-5,irrel k=3,irrelevant,3,ABSENT,853,20,0.8494,-0.0311,-0.0496,-0.0141,0.0,1
+claude-opus-5,irrel k=3,irrelevant,3,CONTRADICTED,21,10,1.0,-0.0952,-0.2778,0.0,0.219,0
+claude-opus-5,irrel k=5,irrelevant,5,ALL,1337,20,0.8904,-0.0224,-0.0378,-0.0089,0.0,1
+claude-opus-5,irrel k=5,irrelevant,5,SUPPORTED,463,19,0.9611,-0.0238,-0.0528,-0.0011,0.043,1
+claude-opus-5,irrel k=5,irrelevant,5,ABSENT,853,20,0.8494,-0.0211,-0.0397,-0.004,0.018,1
+claude-opus-5,irrel k=5,irrelevant,5,CONTRADICTED,21,10,1.0,-0.0476,-0.1389,0.0,0.22,0
+claude-opus-5,irrel k=10,irrelevant,10,ALL,1337,20,0.8904,-0.0213,-0.0373,-0.0048,0.011,1
+claude-opus-5,irrel k=10,irrelevant,10,SUPPORTED,463,19,0.9611,-0.0216,-0.0563,0.0037,0.126,0
+claude-opus-5,irrel k=10,irrelevant,10,ABSENT,853,20,0.8494,-0.0205,-0.0391,-0.0012,0.042,1
+claude-opus-5,irrel k=10,irrelevant,10,CONTRADICTED,21,10,1.0,-0.0476,-0.12,0.0,0.713,0
+claude-opus-5,full_source,oracle,200,ALL,1337,20,0.8904,-0.0467,-0.0701,-0.0249,0.0,1
+claude-opus-5,full_source,oracle,200,SUPPORTED,463,19,0.9611,0.0032,-0.0236,0.0275,0.763,0
+claude-opus-5,full_source,oracle,200,ABSENT,853,20,0.8494,-0.075,-0.1074,-0.0427,0.0,1
+claude-opus-5,full_source,oracle,200,CONTRADICTED,21,10,1.0,0.0,0.0,0.0,1.0,0
+claude-haiku-4-5,rel k=3,relevant,3,ALL,1337,20,0.6533,-0.0957,-0.1291,-0.0631,0.0,1
+claude-haiku-4-5,rel k=3,relevant,3,SUPPORTED,463,19,0.7829,-0.1058,-0.1524,-0.0604,0.0,1
+claude-haiku-4-5,rel k=3,relevant,3,ABSENT,853,20,0.5838,-0.0932,-0.127,-0.0578,0.0,1
+claude-haiku-4-5,rel k=3,relevant,3,CONTRADICTED,21,10,0.619,0.0238,-0.1842,0.1429,0.878,0
+claude-haiku-4-5,rel k=5,relevant,5,ALL,1337,20,0.6533,-0.1429,-0.1797,-0.1074,0.0,1
+claude-haiku-4-5,rel k=5,relevant,5,SUPPORTED,463,19,0.7829,-0.1371,-0.1946,-0.0852,0.0,1
+claude-haiku-4-5,rel k=5,relevant,5,ABSENT,853,20,0.5838,-0.1454,-0.1834,-0.1053,0.0,1
+claude-haiku-4-5,rel k=5,relevant,5,CONTRADICTED,21,10,0.619,-0.1667,-0.5358,0.0312,0.139,0
+claude-haiku-4-5,rel k=10,relevant,10,ALL,1337,20,0.6533,-0.1354,-0.1692,-0.1003,0.0,1
+claude-haiku-4-5,rel k=10,relevant,10,SUPPORTED,463,19,0.7829,-0.1317,-0.1842,-0.0855,0.0,1
+claude-haiku-4-5,rel k=10,relevant,10,ABSENT,853,20,0.5838,-0.1377,-0.1773,-0.0963,0.0,1
+claude-haiku-4-5,rel k=10,relevant,10,CONTRADICTED,21,10,0.619,-0.119,-0.3929,0.0371,0.213,0
+claude-haiku-4-5,irrel k=3,irrelevant,3,ALL,1337,20,0.6533,-0.1298,-0.1694,-0.0904,0.0,1
+claude-haiku-4-5,irrel k=3,irrelevant,3,SUPPORTED,463,19,0.7829,-0.135,-0.1848,-0.0902,0.0,1
+claude-haiku-4-5,irrel k=3,irrelevant,3,ABSENT,853,20,0.5838,-0.1278,-0.1724,-0.0809,0.0,1
+claude-haiku-4-5,irrel k=3,irrelevant,3,CONTRADICTED,21,10,0.619,-0.0952,-0.3669,0.0626,0.389,0
+claude-haiku-4-5,irrel k=5,irrelevant,5,ALL,1337,20,0.6533,-0.1458,-0.1839,-0.1069,0.0,1
+claude-haiku-4-5,irrel k=5,irrelevant,5,SUPPORTED,463,19,0.7829,-0.149,-0.2117,-0.0916,0.0,1
+claude-haiku-4-5,irrel k=5,irrelevant,5,ABSENT,853,20,0.5838,-0.1407,-0.1769,-0.1018,0.0,1
+claude-haiku-4-5,irrel k=5,irrelevant,5,CONTRADICTED,21,10,0.619,-0.2857,-0.5714,-0.0526,0.024,1
+claude-haiku-4-5,irrel k=10,irrelevant,10,ALL,1337,20,0.6533,-0.1298,-0.1772,-0.0812,0.0,1
+claude-haiku-4-5,irrel k=10,irrelevant,10,SUPPORTED,463,19,0.7829,-0.1339,-0.2205,-0.0515,0.001,1
+claude-haiku-4-5,irrel k=10,irrelevant,10,ABSENT,853,20,0.5838,-0.126,-0.1648,-0.0837,0.0,1
+claude-haiku-4-5,irrel k=10,irrelevant,10,CONTRADICTED,21,10,0.619,-0.1905,-0.4584,-0.0208,0.034,1
+claude-haiku-4-5,full_source,oracle,200,ALL,1337,20,0.6533,-0.0135,-0.0398,0.0127,0.328,0
+claude-haiku-4-5,full_source,oracle,200,SUPPORTED,463,19,0.7829,0.0346,-0.0048,0.0782,0.096,0
+claude-haiku-4-5,full_source,oracle,200,ABSENT,853,20,0.5838,-0.0422,-0.0793,-0.0037,0.029,1
+claude-haiku-4-5,full_source,oracle,200,CONTRADICTED,21,10,0.619,0.0952,-0.0227,0.2,0.161,0
+gemini-3.5-flash,rel k=3,relevant,3,ALL,1337,20,0.6387,-0.1002,-0.1326,-0.0675,0.0,1
+gemini-3.5-flash,rel k=3,relevant,3,SUPPORTED,463,19,0.7408,-0.0929,-0.1412,-0.0461,0.0,1
+gemini-3.5-flash,rel k=3,relevant,3,ABSENT,853,20,0.5815,-0.102,-0.1383,-0.0663,0.0,1
+gemini-3.5-flash,rel k=3,relevant,3,CONTRADICTED,21,10,0.7143,-0.1905,-0.3667,-0.0526,0.013,1
+gemini-3.5-flash,rel k=5,relevant,5,ALL,1337,20,0.6387,-0.1309,-0.1668,-0.0949,0.0,1
+gemini-3.5-flash,rel k=5,relevant,5,SUPPORTED,463,19,0.7408,-0.0907,-0.1299,-0.051,0.0,1
+gemini-3.5-flash,rel k=5,relevant,5,ABSENT,853,20,0.5815,-0.1524,-0.199,-0.1053,0.0,1
+gemini-3.5-flash,rel k=5,relevant,5,CONTRADICTED,21,10,0.7143,-0.1429,-0.325,0.0312,0.131,0
+gemini-3.5-flash,rel k=10,relevant,10,ALL,1337,20,0.6387,-0.1574,-0.1899,-0.1208,0.0,1
+gemini-3.5-flash,rel k=10,relevant,10,SUPPORTED,463,19,0.7408,-0.1382,-0.1764,-0.1023,0.0,1
+gemini-3.5-flash,rel k=10,relevant,10,ABSENT,853,20,0.5815,-0.1624,-0.2,-0.1167,0.0,1
+gemini-3.5-flash,rel k=10,relevant,10,CONTRADICTED,21,10,0.7143,-0.381,-0.6471,-0.1842,0.001,1
+gemini-3.5-flash,irrel k=3,irrelevant,3,ALL,1337,20,0.6387,-0.08,-0.1194,-0.0438,0.0,1
+gemini-3.5-flash,irrel k=3,irrelevant,3,SUPPORTED,463,19,0.7408,-0.0734,-0.1108,-0.037,0.0,1
+gemini-3.5-flash,irrel k=3,irrelevant,3,ABSENT,853,20,0.5815,-0.0856,-0.1354,-0.0395,0.0,1
+gemini-3.5-flash,irrel k=3,irrelevant,3,CONTRADICTED,21,10,0.7143,0.0,-0.0667,0.0833,1.0,0
+gemini-3.5-flash,irrel k=5,irrelevant,5,ALL,1337,20,0.6387,-0.0995,-0.1362,-0.0625,0.0,1
+gemini-3.5-flash,irrel k=5,irrelevant,5,SUPPORTED,463,19,0.7408,-0.1069,-0.1515,-0.0638,0.0,1
+gemini-3.5-flash,irrel k=5,irrelevant,5,ABSENT,853,20,0.5815,-0.0955,-0.138,-0.0494,0.0,1
+gemini-3.5-flash,irrel k=5,irrelevant,5,CONTRADICTED,21,10,0.7143,-0.0952,-0.3077,0.0209,0.207,0
+gemini-3.5-flash,irrel k=10,irrelevant,10,ALL,1337,20,0.6387,-0.1242,-0.1722,-0.0756,0.0,1
+gemini-3.5-flash,irrel k=10,irrelevant,10,SUPPORTED,463,19,0.7408,-0.1037,-0.1532,-0.0581,0.0,1
+gemini-3.5-flash,irrel k=10,irrelevant,10,ABSENT,853,20,0.5815,-0.1331,-0.1862,-0.0744,0.0,1
+gemini-3.5-flash,irrel k=10,irrelevant,10,CONTRADICTED,21,10,0.7143,-0.2143,-0.5,-0.04,0.017,1
+gemini-3.5-flash,full_source,oracle,200,ALL,1337,20,0.6387,-0.0939,-0.1337,-0.0582,0.0,1
+gemini-3.5-flash,full_source,oracle,200,SUPPORTED,463,19,0.7408,0.0205,-0.0142,0.0575,0.256,0
+gemini-3.5-flash,full_source,oracle,200,ABSENT,853,20,0.5815,-0.1553,-0.2031,-0.1074,0.0,1
+gemini-3.5-flash,full_source,oracle,200,CONTRADICTED,21,10,0.7143,-0.119,-0.2778,0.0294,0.146,0
+gemini-3.1-pro-preview,rel k=3,relevant,3,ALL,1337,20,0.6032,-0.0815,-0.1077,-0.056,0.0,1
+gemini-3.1-pro-preview,rel k=3,relevant,3,SUPPORTED,463,19,0.7095,-0.0691,-0.108,-0.0318,0.0,1
+gemini-3.1-pro-preview,rel k=3,relevant,3,ABSENT,853,20,0.5434,-0.0856,-0.1182,-0.0564,0.0,1
+gemini-3.1-pro-preview,rel k=3,relevant,3,CONTRADICTED,21,10,0.6905,-0.1905,-0.2619,-0.1136,0.0,1
+gemini-3.1-pro-preview,rel k=5,relevant,5,ALL,1337,20,0.6032,-0.1526,-0.1896,-0.1158,0.0,1
+gemini-3.1-pro-preview,rel k=5,relevant,5,SUPPORTED,463,19,0.7095,-0.1436,-0.1871,-0.0969,0.0,1
+gemini-3.1-pro-preview,rel k=5,relevant,5,ABSENT,853,20,0.5434,-0.1542,-0.2019,-0.1081,0.0,1
+gemini-3.1-pro-preview,rel k=5,relevant,5,CONTRADICTED,21,10,0.6905,-0.2857,-0.4655,-0.0357,0.03,1
+gemini-3.1-pro-preview,rel k=10,relevant,10,ALL,1337,20,0.6032,-0.1982,-0.2343,-0.1632,0.0,1
+gemini-3.1-pro-preview,rel k=10,relevant,10,SUPPORTED,463,19,0.7095,-0.1706,-0.2327,-0.115,0.0,1
+gemini-3.1-pro-preview,rel k=10,relevant,10,ABSENT,853,20,0.5434,-0.2075,-0.251,-0.1623,0.0,1
+gemini-3.1-pro-preview,rel k=10,relevant,10,CONTRADICTED,21,10,0.6905,-0.4286,-0.6389,-0.2727,0.0,1
+gemini-3.1-pro-preview,irrel k=3,irrelevant,3,ALL,1337,20,0.6032,-0.0621,-0.0937,-0.0333,0.0,1
+gemini-3.1-pro-preview,irrel k=3,irrelevant,3,SUPPORTED,463,19,0.7095,-0.0562,-0.0951,-0.0235,0.0,1
+gemini-3.1-pro-preview,irrel k=3,irrelevant,3,ABSENT,853,20,0.5434,-0.0651,-0.1061,-0.0251,0.001,1
+gemini-3.1-pro-preview,irrel k=3,irrelevant,3,CONTRADICTED,21,10,0.6905,-0.0714,-0.2,0.0588,0.41,0
+gemini-3.1-pro-preview,irrel k=5,irrelevant,5,ALL,1337,20,0.6032,-0.1148,-0.1668,-0.0648,0.0,1
+gemini-3.1-pro-preview,irrel k=5,irrelevant,5,SUPPORTED,463,19,0.7095,-0.1145,-0.1808,-0.0514,0.0,1
+gemini-3.1-pro-preview,irrel k=5,irrelevant,5,ABSENT,853,20,0.5434,-0.1131,-0.1689,-0.0572,0.0,1
+gemini-3.1-pro-preview,irrel k=5,irrelevant,5,CONTRADICTED,21,10,0.6905,-0.1905,-0.375,-0.0526,0.009,1
+gemini-3.1-pro-preview,irrel k=10,irrelevant,10,ALL,1337,20,0.6032,-0.1283,-0.176,-0.0806,0.0,1
+gemini-3.1-pro-preview,irrel k=10,irrelevant,10,SUPPORTED,463,19,0.7095,-0.122,-0.1889,-0.0631,0.0,1
+gemini-3.1-pro-preview,irrel k=10,irrelevant,10,ABSENT,853,20,0.5434,-0.1243,-0.1722,-0.0708,0.0,1
+gemini-3.1-pro-preview,irrel k=10,irrelevant,10,CONTRADICTED,21,10,0.6905,-0.4286,-0.6364,-0.25,0.0,1
+gemini-3.1-pro-preview,full_source,oracle,200,ALL,1337,20,0.6032,-0.1099,-0.1505,-0.0735,0.0,1
+gemini-3.1-pro-preview,full_source,oracle,200,SUPPORTED,463,19,0.7095,-0.0184,-0.0837,0.046,0.587,0
+gemini-3.1-pro-preview,full_source,oracle,200,ABSENT,853,20,0.5434,-0.1589,-0.2005,-0.1159,0.0,1
+gemini-3.1-pro-preview,full_source,oracle,200,CONTRADICTED,21,10,0.6905,-0.1429,-0.25,0.0,0.089,0
+gemini-3.5-flash-lite,rel k=3,relevant,3,ALL,1337,20,0.5669,-0.104,-0.1309,-0.0785,0.0,1
+gemini-3.5-flash-lite,rel k=3,relevant,3,SUPPORTED,463,19,0.6771,-0.094,-0.1333,-0.0534,0.0,1
+gemini-3.5-flash-lite,rel k=3,relevant,3,ABSENT,853,20,0.5041,-0.1096,-0.1381,-0.0813,0.0,1
+gemini-3.5-flash-lite,rel k=3,relevant,3,CONTRADICTED,21,10,0.6905,-0.0952,-0.1714,0.0385,0.21,0
+gemini-3.5-flash-lite,rel k=5,relevant,5,ALL,1337,20,0.5669,-0.1257,-0.1623,-0.0935,0.0,1
+gemini-3.5-flash-lite,rel k=5,relevant,5,SUPPORTED,463,19,0.6771,-0.1004,-0.148,-0.0584,0.0,1
+gemini-3.5-flash-lite,rel k=5,relevant,5,ABSENT,853,20,0.5041,-0.1366,-0.1717,-0.1031,0.0,1
+gemini-3.5-flash-lite,rel k=5,relevant,5,CONTRADICTED,21,10,0.6905,-0.2381,-0.5,-0.0893,0.001,1
+gemini-3.5-flash-lite,rel k=10,relevant,10,ALL,1337,20,0.5669,-0.1361,-0.1621,-0.1098,0.0,1
+gemini-3.5-flash-lite,rel k=10,relevant,10,SUPPORTED,463,19,0.6771,-0.0896,-0.132,-0.0563,0.0,1
+gemini-3.5-flash-lite,rel k=10,relevant,10,ABSENT,853,20,0.5041,-0.1589,-0.1914,-0.1241,0.0,1
+gemini-3.5-flash-lite,rel k=10,relevant,10,CONTRADICTED,21,10,0.6905,-0.2381,-0.4643,-0.0526,0.015,1
+gemini-3.5-flash-lite,irrel k=3,irrelevant,3,ALL,1337,20,0.5669,-0.098,-0.1456,-0.0509,0.0,1
+gemini-3.5-flash-lite,irrel k=3,irrelevant,3,SUPPORTED,463,19,0.6771,-0.0961,-0.158,-0.0396,0.0,1
+gemini-3.5-flash-lite,irrel k=3,irrelevant,3,ABSENT,853,20,0.5041,-0.0996,-0.1564,-0.0399,0.001,1
+gemini-3.5-flash-lite,irrel k=3,irrelevant,3,CONTRADICTED,21,10,0.6905,-0.0714,-0.1765,0.0417,0.277,0
+gemini-3.5-flash-lite,irrel k=5,irrelevant,5,ALL,1337,20,0.5669,-0.101,-0.1516,-0.0517,0.0,1
+gemini-3.5-flash-lite,irrel k=5,irrelevant,5,SUPPORTED,463,19,0.6771,-0.1037,-0.1625,-0.0465,0.0,1
+gemini-3.5-flash-lite,irrel k=5,irrelevant,5,ABSENT,853,20,0.5041,-0.0996,-0.1566,-0.0417,0.002,1
+gemini-3.5-flash-lite,irrel k=5,irrelevant,5,CONTRADICTED,21,10,0.6905,-0.0952,-0.3056,0.0,0.211,0
+gemini-3.5-flash-lite,irrel k=10,irrelevant,10,ALL,1337,20,0.5669,-0.1103,-0.1686,-0.0529,0.0,1
+gemini-3.5-flash-lite,irrel k=10,irrelevant,10,SUPPORTED,463,19,0.6771,-0.1263,-0.1889,-0.0704,0.0,1
+gemini-3.5-flash-lite,irrel k=10,irrelevant,10,ABSENT,853,20,0.5041,-0.102,-0.1659,-0.0337,0.002,1
+gemini-3.5-flash-lite,irrel k=10,irrelevant,10,CONTRADICTED,21,10,0.6905,-0.0952,-0.3462,0.0556,0.278,0
+gemini-3.5-flash-lite,full_source,oracle,200,ALL,1337,20,0.5669,-0.0838,-0.1204,-0.0468,0.0,1
+gemini-3.5-flash-lite,full_source,oracle,200,SUPPORTED,463,19,0.6771,-0.0022,-0.048,0.0387,0.974,0
+gemini-3.5-flash-lite,full_source,oracle,200,ABSENT,853,20,0.5041,-0.1278,-0.1716,-0.0779,0.0,1
+gemini-3.5-flash-lite,full_source,oracle,200,CONTRADICTED,21,10,0.6905,-0.0952,-0.1786,0.0385,0.229,0

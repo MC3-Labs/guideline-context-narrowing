@@ -1,0 +1,121 @@
+model,condition,rubric_part,n_q,mean_ctx,mean_ref,effect,ci_lo,ci_hi
+claude-opus-5,rel k=3,SUPPORTED,95,0.9721,0.9717,0.0004,-0.0117,0.0119
+claude-opus-5,rel k=3,ABSENT,128,0.8498,0.8805,-0.0307,-0.051,-0.0106
+claude-opus-5,rel k=5,SUPPORTED,95,0.9642,0.9717,-0.0074,-0.0164,-0.0003
+claude-opus-5,rel k=5,ABSENT,128,0.8461,0.8805,-0.0344,-0.0509,-0.019
+claude-opus-5,rel k=10,SUPPORTED,95,0.9676,0.9717,-0.0041,-0.0209,0.0097
+claude-opus-5,rel k=10,ABSENT,128,0.8472,0.8805,-0.0333,-0.0715,0.0008
+claude-opus-5,irrel k=3,SUPPORTED,95,0.9629,0.9717,-0.0088,-0.0278,0.0095
+claude-opus-5,irrel k=3,ABSENT,128,0.8486,0.8805,-0.0319,-0.0482,-0.0162
+claude-opus-5,irrel k=5,SUPPORTED,95,0.9556,0.9717,-0.016,-0.0378,0.0012
+claude-opus-5,irrel k=5,ABSENT,128,0.8585,0.8805,-0.022,-0.0387,-0.0044
+claude-opus-5,irrel k=10,SUPPORTED,95,0.9612,0.9717,-0.0104,-0.0298,0.0033
+claude-opus-5,irrel k=10,ABSENT,128,0.8725,0.8805,-0.0079,-0.0299,0.0197
+claude-opus-5,full_source,SUPPORTED,95,0.9825,0.9717,0.0109,-0.0039,0.0282
+claude-opus-5,full_source,ABSENT,128,0.8311,0.8805,-0.0494,-0.0768,-0.0219
+claude-opus-5,strong_retriever,SUPPORTED,95,0.9715,0.9717,-0.0002,-0.011,0.0099
+claude-opus-5,strong_retriever,ABSENT,128,0.8378,0.8805,-0.0427,-0.0663,-0.019
+claude-opus-5,ignore_if_irrelevant,SUPPORTED,95,0.9594,0.9717,-0.0122,-0.0255,-0.0017
+claude-opus-5,ignore_if_irrelevant,ABSENT,128,0.8702,0.8805,-0.0102,-0.0275,0.0069
+claude-opus-5,sandwiched_full_source,SUPPORTED,95,0.9746,0.9717,0.003,-0.0094,0.0168
+claude-opus-5,sandwiched_full_source,ABSENT,128,0.8567,0.8805,-0.0238,-0.0475,-0.0002
+claude-opus-5,gold_padded,SUPPORTED,94,0.9921,0.9652,0.0269,0.012,0.0436
+claude-opus-5,gold_padded,ABSENT,86,0.8529,0.8715,-0.0186,-0.04,0.0023
+claude-opus-5,distractor_only,SUPPORTED,94,0.9663,0.9652,0.0012,-0.0149,0.0155
+claude-opus-5,distractor_only,ABSENT,86,0.8568,0.8715,-0.0147,-0.0419,0.0116
+claude-haiku-4-5,rel k=3,SUPPORTED,95,0.7517,0.8142,-0.0624,-0.1137,-0.0086
+claude-haiku-4-5,rel k=3,ABSENT,128,0.5747,0.6542,-0.0795,-0.1176,-0.0402
+claude-haiku-4-5,rel k=5,SUPPORTED,95,0.7005,0.8142,-0.1136,-0.1743,-0.0556
+claude-haiku-4-5,rel k=5,ABSENT,128,0.5348,0.6542,-0.1195,-0.1569,-0.0785
+claude-haiku-4-5,rel k=10,SUPPORTED,95,0.7081,0.8142,-0.1061,-0.1691,-0.0543
+claude-haiku-4-5,rel k=10,ABSENT,128,0.5301,0.6542,-0.1241,-0.1679,-0.079
+claude-haiku-4-5,irrel k=3,SUPPORTED,95,0.6934,0.8142,-0.1208,-0.171,-0.0746
+claude-haiku-4-5,irrel k=3,ABSENT,128,0.5544,0.6542,-0.0998,-0.1373,-0.0582
+claude-haiku-4-5,irrel k=5,SUPPORTED,95,0.6637,0.8142,-0.1505,-0.2119,-0.0919
+claude-haiku-4-5,irrel k=5,ABSENT,128,0.5479,0.6542,-0.1063,-0.1467,-0.0619
+claude-haiku-4-5,irrel k=10,SUPPORTED,95,0.6861,0.8142,-0.1281,-0.2004,-0.0547
+claude-haiku-4-5,irrel k=10,ABSENT,128,0.5345,0.6542,-0.1197,-0.1559,-0.0834
+claude-haiku-4-5,full_source,SUPPORTED,95,0.8428,0.8142,0.0286,-0.0148,0.0764
+claude-haiku-4-5,full_source,ABSENT,128,0.6172,0.6542,-0.0371,-0.0788,0.008
+claude-haiku-4-5,strong_retriever,SUPPORTED,95,0.7617,0.8142,-0.0525,-0.0944,-0.0072
+claude-haiku-4-5,strong_retriever,ABSENT,128,0.5561,0.6542,-0.0982,-0.1368,-0.0602
+claude-haiku-4-5,ignore_if_irrelevant,SUPPORTED,95,0.7618,0.8142,-0.0524,-0.0976,-0.0039
+claude-haiku-4-5,ignore_if_irrelevant,ABSENT,128,0.602,0.6542,-0.0522,-0.0795,-0.0236
+claude-haiku-4-5,sandwiched_full_source,SUPPORTED,95,0.8498,0.8142,0.0357,0.001,0.0755
+claude-haiku-4-5,sandwiched_full_source,ABSENT,128,0.6353,0.6542,-0.0189,-0.0563,0.0194
+claude-haiku-4-5,gold_padded,SUPPORTED,94,0.9266,0.8161,0.1106,0.0575,0.1706
+claude-haiku-4-5,gold_padded,ABSENT,86,0.5329,0.634,-0.1011,-0.1602,-0.0427
+claude-haiku-4-5,distractor_only,SUPPORTED,94,0.6502,0.8161,-0.1659,-0.2244,-0.1038
+claude-haiku-4-5,distractor_only,ABSENT,86,0.5409,0.634,-0.0931,-0.1594,-0.0291
+gemini-3.5-flash,rel k=3,SUPPORTED,95,0.748,0.8113,-0.0633,-0.1054,-0.0254
+gemini-3.5-flash,rel k=3,ABSENT,128,0.5639,0.6561,-0.0922,-0.1207,-0.0637
+gemini-3.5-flash,rel k=5,SUPPORTED,95,0.7342,0.8113,-0.077,-0.1167,-0.0392
+gemini-3.5-flash,rel k=5,ABSENT,128,0.5089,0.6561,-0.1471,-0.1902,-0.1042
+gemini-3.5-flash,rel k=10,SUPPORTED,95,0.6859,0.8113,-0.1254,-0.1787,-0.0792
+gemini-3.5-flash,rel k=10,ABSENT,128,0.5254,0.6561,-0.1307,-0.1662,-0.0936
+gemini-3.5-flash,irrel k=3,SUPPORTED,95,0.736,0.8113,-0.0753,-0.116,-0.0384
+gemini-3.5-flash,irrel k=3,ABSENT,128,0.5785,0.6561,-0.0776,-0.1223,-0.0338
+gemini-3.5-flash,irrel k=5,SUPPORTED,95,0.7001,0.8113,-0.1112,-0.1666,-0.0639
+gemini-3.5-flash,irrel k=5,ABSENT,128,0.5765,0.6561,-0.0795,-0.1261,-0.0327
+gemini-3.5-flash,irrel k=10,SUPPORTED,95,0.6848,0.8113,-0.1264,-0.2026,-0.0606
+gemini-3.5-flash,irrel k=10,ABSENT,128,0.5573,0.6561,-0.0987,-0.1556,-0.0391
+gemini-3.5-flash,full_source,SUPPORTED,95,0.8159,0.8113,0.0046,-0.0363,0.0434
+gemini-3.5-flash,full_source,ABSENT,128,0.5292,0.6561,-0.1268,-0.1749,-0.0779
+gemini-3.5-flash,strong_retriever,SUPPORTED,95,0.693,0.8113,-0.1182,-0.1591,-0.0816
+gemini-3.5-flash,strong_retriever,ABSENT,128,0.5078,0.6561,-0.1483,-0.181,-0.1118
+gemini-3.5-flash,ignore_if_irrelevant,SUPPORTED,95,0.7757,0.8113,-0.0356,-0.0632,-0.011
+gemini-3.5-flash,ignore_if_irrelevant,ABSENT,128,0.5958,0.6561,-0.0603,-0.0901,-0.0304
+gemini-3.5-flash,sandwiched_full_source,SUPPORTED,95,0.8588,0.8113,0.0476,0.0105,0.0793
+gemini-3.5-flash,sandwiched_full_source,ABSENT,128,0.5621,0.6561,-0.0939,-0.1268,-0.0608
+gemini-3.5-flash,gold_padded,SUPPORTED,94,0.9267,0.8015,0.1252,0.0839,0.1724
+gemini-3.5-flash,gold_padded,ABSENT,86,0.3999,0.6258,-0.2259,-0.3107,-0.1413
+gemini-3.5-flash,distractor_only,SUPPORTED,94,0.7841,0.8015,-0.0174,-0.0445,0.0108
+gemini-3.5-flash,distractor_only,ABSENT,86,0.6181,0.6258,-0.0077,-0.0502,0.0267
+gemini-3.1-pro-preview,rel k=3,SUPPORTED,95,0.7332,0.7765,-0.0433,-0.0846,0.0007
+gemini-3.1-pro-preview,rel k=3,ABSENT,128,0.5593,0.6267,-0.0674,-0.1036,-0.0321
+gemini-3.1-pro-preview,rel k=5,SUPPORTED,95,0.6634,0.7765,-0.113,-0.155,-0.0686
+gemini-3.1-pro-preview,rel k=5,ABSENT,128,0.4639,0.6267,-0.1629,-0.2129,-0.1122
+gemini-3.1-pro-preview,rel k=10,SUPPORTED,95,0.6187,0.7765,-0.1577,-0.2378,-0.0953
+gemini-3.1-pro-preview,rel k=10,ABSENT,128,0.4305,0.6267,-0.1962,-0.2558,-0.1414
+gemini-3.1-pro-preview,irrel k=3,SUPPORTED,95,0.7323,0.7765,-0.0442,-0.0879,-0.0014
+gemini-3.1-pro-preview,irrel k=3,ABSENT,128,0.5763,0.6267,-0.0505,-0.0886,-0.0126
+gemini-3.1-pro-preview,irrel k=5,SUPPORTED,95,0.6899,0.7765,-0.0866,-0.1678,-0.0172
+gemini-3.1-pro-preview,irrel k=5,ABSENT,128,0.5115,0.6267,-0.1152,-0.1758,-0.0569
+gemini-3.1-pro-preview,irrel k=10,SUPPORTED,95,0.6573,0.7765,-0.1191,-0.194,-0.0606
+gemini-3.1-pro-preview,irrel k=10,ABSENT,128,0.5171,0.6267,-0.1096,-0.1644,-0.0505
+gemini-3.1-pro-preview,full_source,SUPPORTED,95,0.7547,0.7765,-0.0217,-0.0849,0.0355
+gemini-3.1-pro-preview,full_source,ABSENT,128,0.4752,0.6267,-0.1515,-0.1977,-0.1039
+gemini-3.1-pro-preview,strong_retriever,SUPPORTED,95,0.6146,0.7765,-0.1618,-0.2034,-0.1236
+gemini-3.1-pro-preview,strong_retriever,ABSENT,128,0.4267,0.6267,-0.2001,-0.2414,-0.1646
+gemini-3.1-pro-preview,ignore_if_irrelevant,SUPPORTED,95,0.7235,0.7765,-0.0529,-0.0976,-0.0086
+gemini-3.1-pro-preview,ignore_if_irrelevant,ABSENT,128,0.5591,0.6267,-0.0676,-0.1125,-0.0235
+gemini-3.1-pro-preview,sandwiched_full_source,SUPPORTED,95,0.7893,0.7765,0.0128,-0.0347,0.0586
+gemini-3.1-pro-preview,sandwiched_full_source,ABSENT,128,0.5008,0.6267,-0.1259,-0.1717,-0.0793
+gemini-3.1-pro-preview,gold_padded,SUPPORTED,94,0.8966,0.7787,0.1178,0.079,0.1668
+gemini-3.1-pro-preview,gold_padded,ABSENT,86,0.3291,0.5854,-0.2563,-0.3241,-0.1813
+gemini-3.1-pro-preview,distractor_only,SUPPORTED,94,0.7436,0.7787,-0.0352,-0.0718,-0.0025
+gemini-3.1-pro-preview,distractor_only,ABSENT,86,0.5775,0.5854,-0.0079,-0.0355,0.0195
+gemini-3.5-flash-lite,rel k=3,SUPPORTED,95,0.6533,0.7471,-0.0937,-0.1433,-0.0489
+gemini-3.5-flash-lite,rel k=3,ABSENT,128,0.463,0.5934,-0.1304,-0.1693,-0.0937
+gemini-3.5-flash-lite,rel k=5,SUPPORTED,95,0.6555,0.7471,-0.0915,-0.1414,-0.0471
+gemini-3.5-flash-lite,rel k=5,ABSENT,128,0.4657,0.5934,-0.1277,-0.172,-0.0895
+gemini-3.5-flash-lite,rel k=10,SUPPORTED,95,0.6437,0.7471,-0.1034,-0.168,-0.0524
+gemini-3.5-flash-lite,rel k=10,ABSENT,128,0.4557,0.5934,-0.1377,-0.1834,-0.0922
+gemini-3.5-flash-lite,irrel k=3,SUPPORTED,95,0.6383,0.7471,-0.1087,-0.164,-0.057
+gemini-3.5-flash-lite,irrel k=3,ABSENT,128,0.4812,0.5934,-0.1122,-0.1617,-0.0627
+gemini-3.5-flash-lite,irrel k=5,SUPPORTED,95,0.65,0.7471,-0.0971,-0.1697,-0.0345
+gemini-3.5-flash-lite,irrel k=5,ABSENT,128,0.5037,0.5934,-0.0897,-0.1381,-0.0435
+gemini-3.5-flash-lite,irrel k=10,SUPPORTED,95,0.6223,0.7471,-0.1248,-0.1964,-0.0604
+gemini-3.5-flash-lite,irrel k=10,ABSENT,128,0.4923,0.5934,-0.1012,-0.15,-0.0534
+gemini-3.5-flash-lite,full_source,SUPPORTED,95,0.7274,0.7471,-0.0197,-0.0879,0.0537
+gemini-3.5-flash-lite,full_source,ABSENT,128,0.4934,0.5934,-0.1,-0.1454,-0.0456
+gemini-3.5-flash-lite,strong_retriever,SUPPORTED,95,0.6575,0.7471,-0.0896,-0.157,-0.0293
+gemini-3.5-flash-lite,strong_retriever,ABSENT,128,0.4457,0.5934,-0.1478,-0.1986,-0.1046
+gemini-3.5-flash-lite,ignore_if_irrelevant,SUPPORTED,95,0.7071,0.7471,-0.04,-0.0816,-0.0009
+gemini-3.5-flash-lite,ignore_if_irrelevant,ABSENT,128,0.5242,0.5934,-0.0693,-0.0999,-0.0404
+gemini-3.5-flash-lite,sandwiched_full_source,SUPPORTED,95,0.7917,0.7471,0.0446,-0.0123,0.1066
+gemini-3.5-flash-lite,sandwiched_full_source,ABSENT,128,0.5428,0.5934,-0.0506,-0.0899,-0.007
+gemini-3.5-flash-lite,gold_padded,SUPPORTED,94,0.8714,0.7409,0.1305,0.085,0.1795
+gemini-3.5-flash-lite,gold_padded,ABSENT,86,0.3393,0.5928,-0.2535,-0.3215,-0.1794
+gemini-3.5-flash-lite,distractor_only,SUPPORTED,94,0.7357,0.7409,-0.0052,-0.0477,0.0355
+gemini-3.5-flash-lite,distractor_only,ABSENT,86,0.5429,0.5928,-0.0499,-0.0902,-0.0206

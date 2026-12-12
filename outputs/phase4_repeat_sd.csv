@@ -1,0 +1,4 @@
+arm,within_cell_sd_mean,within_cell_sd_median,n_questions,se_of_arm_mean_from_sampling
+gold_padded,0.0484,0.0312,94,0.0078
+no_context_v2,0.0474,0.0388,94,0.0069
+relevant,0.067,0.0566,136,0.0081

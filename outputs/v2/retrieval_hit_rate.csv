@@ -1,0 +1,4 @@
+k,n_supported_criteria,criterion_hit_rate,doc_hit_rate,questions_with_any_hit,questions_all_hit
+3,463,0.093,0.706,0.263,0.042
+5,463,0.119,0.78,0.316,0.042
+10,463,0.171,0.829,0.379,0.053

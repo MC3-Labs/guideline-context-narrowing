@@ -1,0 +1,15 @@
+condition,category,n_criteria,no_ctx_attainment,effect,ci_lo,ci_hi,loss_rate,share_of_lost_points
+Retrieved k=5,Complications,168,0.601,-0.17,-0.237,-0.094,0.407,0.149
+Retrieved k=5,Diagnosis,21,0.99,-0.038,-0.115,0.009,0.068,0.033
+Retrieved k=5,Differential diagnosis,193,0.498,-0.083,-0.138,-0.039,0.327,0.097
+Retrieved k=5,"History, symptoms, risk factors",196,0.887,-0.028,-0.051,-0.008,0.075,0.036
+Retrieved k=5,Other (entity-specific sections),162,0.588,-0.176,-0.232,-0.101,0.378,0.137
+Retrieved k=5,Treatment and follow-up,324,0.71,-0.16,-0.202,-0.12,0.311,0.352
+Retrieved k=5,Work-up and monitoring,273,0.657,-0.092,-0.139,-0.051,0.247,0.197
+Full guideline,Complications,168,0.601,-0.069,-0.125,-0.017,0.333,0.131
+Full guideline,Diagnosis,21,0.99,-0.005,-0.026,0.015,0.019,0.005
+Full guideline,Differential diagnosis,193,0.498,-0.076,-0.127,-0.033,0.359,0.12
+Full guideline,"History, symptoms, risk factors",196,0.887,-0.042,-0.077,-0.012,0.077,0.054
+Full guideline,Other (entity-specific sections),162,0.588,-0.067,-0.136,0.004,0.303,0.126
+Full guideline,Treatment and follow-up,324,0.71,-0.091,-0.134,-0.048,0.274,0.362
+Full guideline,Work-up and monitoring,273,0.657,-0.066,-0.126,-0.01,0.249,0.201

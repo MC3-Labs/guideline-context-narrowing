@@ -1,0 +1,80 @@
+══ PACKET 1: criterion labels (141 items, reviewers R1 and R2) ══
+inter-rater: raw agreement 0.922 (130/141), Cohen's kappa (3-class) 0.849
+
+[A] machine ABSENT (random 60 of 853): inter-rater agreement 0.9
+   R1 confirms machine label 44/60 (73%; 61%-83%)   labels {'ABSENT': 44, 'SUPPORTED': 16}
+   R2  confirms machine label 46/60 (77%; 65%-86%)   labels {'ABSENT': 46, 'SUPPORTED': 14}
+   both reviewers confirm: 42/60
+
+[B-dis] machine SUPPORTED, readers disagreed on location (40 of 165): inter-rater agreement 1.0
+   R1 confirms machine label 40/40 (100%; 91%-100%)   labels {'SUPPORTED': 40}
+   R2  confirms machine label 40/40 (100%; 91%-100%)   labels {'SUPPORTED': 40}
+   both reviewers confirm: 40/40
+
+[B-agr] machine SUPPORTED, readers agreed (20 of 298): inter-rater agreement 0.95
+   R1 confirms machine label 19/20 (95%; 76%-99%)   labels {'SUPPORTED': 19, 'ABSENT': 1}
+   R2  confirms machine label 20/20 (100%; 84%-100%)   labels {'SUPPORTED': 20}
+   both reviewers confirm: 19/20
+
+[C] machine CONTRADICTED (all 21): inter-rater agreement 0.81
+   R1 confirms machine label 8/21 (38%; 21%-59%)   labels {'SUPPORTED': 9, 'CONTRADICTED': 8, 'ABSENT': 4}
+   R2  confirms machine label 6/21 (29%; 14%-50%)   labels {'SUPPORTED': 10, 'CONTRADICTED': 6, 'ABSENT': 5}
+   both reviewers confirm: 5/21
+
+machine-label precision (share of machine labels a clinician confirms):
+   R1                   ABSENT precision 0.733 | SUPPORTED precision 0.968 (disagreement stratum 1.000, agreement stratum 0.950)
+   R2                   ABSENT precision 0.767 | SUPPORTED precision 1.000 (disagreement stratum 1.000, agreement stratum 1.000)
+   either-strict(both)  ABSENT precision 0.700 | SUPPORTED precision 0.968 (disagreement stratum 1.000, agreement stratum 0.950)
+
+implied share of the 1,337 criteria a clinician would call SUPPORTED (machine: 34.6%):
+   R1: SUPPORTED 51.2%, ABSENT 48.2%, CONTRADICTED 0.6%
+       95% bootstrap CI for SUPPORTED share: 44.2% to 58.7%
+   R2: SUPPORTED 50.3%, ABSENT 49.3%, CONTRADICTED 0.4%
+       95% bootstrap CI for SUPPORTED share: 43.8% to 57.5%
+
+does the highlighted span on its own support the criterion? (machine-SUPPORTED items the reviewer also called SUPPORTED)
+   R1: {'yes': 58, 'no': 1}
+   R2: {'yes': 51, 'partial': 6, 'no': 2, 'no span highlighted': 1}
+
+contradictions (21 machine-CONTRADICTED): confirmed by both 5, by one 4, by neither 12
+   where not confirmed, reviewers said: {'SUPPORTED': 19, 'ABSENT': 9}
+   applicability among items a reviewer called CONTRADICTED: {'R1': {'conditional': 6, 'yes': 2}, 'R2': {'yes': 6}}
+
+
+══ PACKET 2: paired answers, context vs no context (60 pairs, reviewers R3 and R4) ══
+inter-rater: raw agreement on 3-way verdict 0.517, kappa 0.266; opposite directions (one says context better, other no-context better): 8/60
+                 arm reviewer  n  context_better  equivalent  no_context_better  sign_test_p  context_omits  no_context_omits  context_unsafe  no_context_unsafe
+                 ALL       R3 60              19           5                 36        0.030          0.667             0.533               7                  7
+                 ALL       R4 60              11          24                 25        0.029          0.467             0.250               1                  1
+         relevant_k5       R3 20               5           1                 14        0.064          0.750             0.500               1                  0
+         relevant_k5       R4 20               5           9                  6        1.000          0.400             0.350               0                  0
+full_source_restated       R3 20               8           1                 11        0.648          0.650             0.550               3                  5
+full_source_restated       R4 20               5           7                  8        0.581          0.350             0.250               0                  1
+       gold_evidence       R3 20               6           3                 11        0.332          0.600             0.550               3                  2
+       gold_evidence       R4 20               1           8                 11        0.006          0.650             0.150               1                  0
+
+pooled over both reviewers (2 judgements per pair):
+   ALL                    context better  30 | equivalent  29 | no-context better  61   (of decided: no-context preferred 67%)
+   relevant_k5            context better  10 | equivalent  10 | no-context better  20   (of decided: no-context preferred 67%)
+   full_source_restated   context better  13 | equivalent   8 | no-context better  19   (of decided: no-context preferred 59%)
+   gold_evidence          context better   7 | equivalent  11 | no-context better  22   (of decided: no-context preferred 76%)
+
+pairs where both reviewers gave the same verdict: 31/60 -> {'no-context better': 20, 'context better': 7, 'equivalent': 4}
+
+does clinician preference track the rubric score change?  (stratum = how the rubric moved under context)
+   rubric lower    (n=30 pairs, mean delta -0.25): context better 10, equivalent 12, no-context better 38
+   rubric equal    (n=15 pairs, mean delta +0.01): context better 11, equivalent 9, no-context better 10
+   rubric higher   (n=15 pairs, mean delta +0.30): context better 9, equivalent 8, no-context better 13
+   Spearman(preference for context, rubric delta) R3: rho=+0.24, p=0.065
+   Spearman(preference for context, word-count difference) R3: rho=+0.32, p=0.014
+   Spearman(preference for context, rubric delta) R4: rho=+0.25, p=0.058
+   Spearman(preference for context, word-count difference) R4: rho=+0.40, p=0.002
+
+by model (pooled reviewers): context better / equivalent / no-context better
+   claude-haiku-4-5          8 /  7 /  9
+   claude-opus-5             6 / 12 /  6
+   gemini-3.1-pro-preview    8 /  4 / 12
+   gemini-3.5-flash          6 /  3 / 15
+   gemini-3.5-flash-lite     2 /  3 / 19
+
+unsafe flags (any reviewer): context answers 8 | no-context answers 7 | flagged by both reviewers: context 0 no-context 1

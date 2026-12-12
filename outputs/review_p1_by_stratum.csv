@@ -1,0 +1,5 @@
+stratum,description,n,inter_rater_agree,R1_confirms_machine,R1_labels,R2_confirms_machine,R2_labels,consensus_confirms,both_confirm_of_all
+A,machine ABSENT (random 60 of 853),60,0.9,44/60 (73%; 61%-83%),"{'ABSENT': 44, 'SUPPORTED': 16}",46/60 (77%; 65%-86%),"{'ABSENT': 46, 'SUPPORTED': 14}",42/54,42/60
+B-dis,"machine SUPPORTED, readers disagreed on location (40 of 165)",40,1.0,40/40 (100%; 91%-100%),{'SUPPORTED': 40},40/40 (100%; 91%-100%),{'SUPPORTED': 40},40/40,40/40
+B-agr,"machine SUPPORTED, readers agreed (20 of 298)",20,0.95,19/20 (95%; 76%-99%),"{'SUPPORTED': 19, 'ABSENT': 1}",20/20 (100%; 84%-100%),{'SUPPORTED': 20},19/19,19/20
+C,machine CONTRADICTED (all 21),21,0.81,8/21 (38%; 21%-59%),"{'SUPPORTED': 9, 'CONTRADICTED': 8, 'ABSENT': 4}",6/21 (29%; 14%-50%),"{'SUPPORTED': 10, 'CONTRADICTED': 6, 'ABSENT': 5}",5/17,5/21

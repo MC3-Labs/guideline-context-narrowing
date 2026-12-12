@@ -1,0 +1,4 @@
+group,criteria,questions,oracle_questions,supported_original,absent_original,supported_revised,absent_revised,supported_criteria_with_hit_data,passage_recall_k5,document_recall_k5
+organisation matches (7 cases),443,47,36,0.4018,0.5779,0.5034,0.4673,178,0.118,0.8202
+organisation differs (13 cases),894,89,58,0.3188,0.6678,0.3714,0.6107,285,0.1193,0.7544
+all 20 cases,1337,136,94,0.3463,0.638,0.4151,0.5632,463,0.1188,0.7797

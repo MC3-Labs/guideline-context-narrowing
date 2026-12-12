@@ -1,0 +1,5 @@
+criteria: 1337; originally absent: 853; in guidelines not read in full: 651; re-read: 651
+re-read outcome: ABSENT 551 (84.6%), SUPPORTED 92 (14.1%), CONTRADICTED 8 (1.2%)
+re-read criteria where a non-absent verdict was demoted for an unverifiable quote: 11
+original shares: ABSENT 853 (63.8%), SUPPORTED 463 (34.6%), CONTRADICTED 21 (1.6%)
+revised shares: ABSENT 753 (56.3%), SUPPORTED 555 (41.5%), CONTRADICTED 29 (2.2%)

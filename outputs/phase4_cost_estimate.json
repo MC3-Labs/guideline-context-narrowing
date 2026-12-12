@@ -1,0 +1,12 @@
+{
+ "4.1 oracle arm (940 gens)": 14.84,
+ "4.2 strong retriever (272)": 2.07,
+ "4.3 ignore-if-irrelevant (272)": 2.08,
+ "4.4 repeated sampling (1,380, Flash)": 14.7,
+ "position ablation (272)": 19.33,
+ "grading all new generations, Gemini judge (3,136)": 21.78,
+ "regrade primary grid, Gemini judge v2 (5,440)": 38.63,
+ "regrade controls (816)": 5.87,
+ "4.5 second judge, Sonnet 5 (2,300)": 15.58,
+ "total": 134.88
+}

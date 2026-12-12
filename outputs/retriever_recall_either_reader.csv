@@ -1,0 +1,7 @@
+config,k,hit_a,either
+bge-m3,3,0.093,0.104
+bge-m3,5,0.119,0.134
+bge-m3,10,0.171,0.194
+rw3+hybrid+rerank100,3,0.14,0.162
+rw3+hybrid+rerank100,5,0.197,0.229
+rw3+hybrid+rerank100,10,0.309,0.371

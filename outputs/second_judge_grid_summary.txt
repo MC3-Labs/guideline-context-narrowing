@@ -1,0 +1,9 @@
+second judge graded 5440 of 5,440 primary-grid answers; incomplete rubric coverage in 0
+criterion-level agreement with primary judge: 0.874, kappa 0.786, n = 53480
+question-score correlation between judges: r = 0.960; mean score primary 0.662, second 0.625
+contrasts negative under second judge: 35/35; CI below zero: 33; Holm p<.05: 30
+correlation of the 35 effects between judges: r = 0.984; max |difference| 0.021
+no-context means under second judge: {'claude-opus-5': 0.875, 'claude-haiku-4-5': 0.665, 'gemini-3.5-flash': 0.678, 'gemini-3.1-pro-preview': 0.65, 'gemini-3.5-flash-lite': 0.611}
+not negative or not significant under second judge:            model   condition  effect_second  effect_primary
+   claude-opus-5  irrel k=10        -0.0126         -0.0107
+claude-haiku-4-5 full_source        -0.0226         -0.0245
